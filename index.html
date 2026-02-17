@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Светлая Память | Организация мероприятий</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        customGray: {
+                            50: '#f9f9f9',
+                            100: '#f2f2f2',
+                            200: '#e5e5e5',
+                            300: '#d1d1d1',
+                            400: '#b0b0b0',
+                            500: '#8f8f8f',
+                            600: '#6f6f6f',
+                            700: '#525252',
+                            800: '#393939',
+                            900: '#202020'
+                        },
+                        softBlue: '#a2baff',
+                        softPurple: '#cbb2fe'
+                    },
+                    fontFamily: {
+                        body: ['Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply bg-customGray-100 text-customGray-800;
+            }
+            h1, h2, h3, h4 {
+                @apply font-bold;
+            }
+            .transition-opacity {
+                transition: opacity 0.3s ease-in-out;
+            }
+        }
+        @layer components {
+            .btn-primary {
+                @apply bg-softBlue hover:bg-softPurple text-white py-3 px-6 rounded-full transition-colors duration-300 shadow-md;
+            }
+            .card {
+                @apply bg-white rounded-lg shadow-md overflow-hidden;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md py-4">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-xl font-bold text-customGray-800">Светлая Память</a>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#weddings" class="hover:text-softBlue transition-colors">Свадьбы</a>
+                    <a href="#funerals" class="hover:text-softBlue transition-colors">Похороны</a>
+                    <a href="#about" class="hover:text-softBlue transition-colors">О нас</a>
+                    <a href="#contact" class="hover:text-softBlue transition-colors">Контакты</a>
+                </nav>
+                <button class="md:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-customGray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6">Организация мероприятий любого уровня сложности</h1>
+                    <p class="text-customGray-700 text-lg mb-8">Поможем провести важные события вашей жизни с заботой и вниманием к деталям. Свадьбы, похороны, юбилеи – мы рядом в любой момент.</p>
+                    <a href="#contact" class="btn-primary">Связаться с нами</a>
+                </div>
+                <div>
+                    <img src="https://images.unsplash.com/photo-1559521788-1d56ec403182?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Организация мероприятий"
+                         class="rounded-lg shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weddings Section -->
+    <section id="weddings" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Свадьбы</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Wedding Card 1 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1523906834604-2516f54da2c2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Свадьба"
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Романтическая классика</h3>
+                        <p class="text-customGray-700 mb-4">Изысканное оформление, живая музыка, незабываемая церемония.</p>
+                        <a href="#" class="text-softBlue hover:underline">Подробнее</a>
+                    </div>
+                </div>
+                <!-- Wedding Card 2 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1505765050516-f79dc36fee8f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Свадьба"
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Современный минимализм</h3>
+                        <p class="text-customGray-700 mb-4">Стильное оформление, уникальные детали, индивидуальный подход.</p>
+                        <a href="#" class="text-softBlue hover:underline">Подробнее</a>
+                    </div>
+                </div>
+                <!-- Wedding Card 3 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1495147466023-ac5c588e2e7a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Свадьба"
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Тематическая свадьба</h3>
+                        <p class="text-customGray-700 mb-4">Воплотим ваши самые смелые идеи в реальность. Любая тематика по вашему желанию.</p>
+                        <a href="#" class="text-softBlue hover:underline">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Funerals Section -->
+    <section id="funerals" class="py-16 bg-customGray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Похороны</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Funeral Card 1 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1585420885541-03c81a9f19a2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Похороны"
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Организация похорон "под ключ"</h3>
+                        <p class="text-customGray-700 mb-4">Полный комплекс услуг: от оформления документов до организации поминального обеда.</p>
+                        <a href="#" class="text-softBlue hover:underline">Подробнее</a>
+                    </div>
+                </div>
+                <!-- Funeral Card 2 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1610377482358-c0287421b6bc?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Похороны"
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Ритуальные принадлежности</h3>
+                        <p class="text-customGray-700 mb-4">Широкий выбор гробов, венков, одежды и других необходимых товаров.</p>
+                        <a href="#" class="text-softBlue hover:underline">Подробнее</a>
+                    </div>
+                </div>
+                <!-- Funeral Card 3 -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1628746562798-ae9f0346453f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Похороны"
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Транспортные услуги</h3>
+                        <p class="text-customGray-700 mb-4">Перевозка тела по городу, области и за ее пределами. Организация прощальной церемонии.</p>
+                        <a href="#" class="text-softBlue hover:underline">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">О нас</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" 
+                         alt="Наша команда"
+                         class="rounded-lg shadow-lg">
+                </div>
+                <div>
+                    <p class="text-customGray-700 text-lg mb-6">Мы – команда профессионалов с многолетним опытом в организации мероприятий различного формата. Наша миссия – сделать важные моменты вашей жизни максимально комфортными и запоминающимися.</p>
+                    <p class="text-customGray-700 text-lg mb-6">Мы ценим каждого клиента и предлагаем индивидуальный подход к каждому заказу. Наша главная цель – ваше удовлетворение и спокойствие.</p>
+                    <ul class="list-disc pl-5 text-customGray-700 text-lg">
+                        <li>Профессиональная организация</li>
+                        <li>Индивидуальный подход</li>
+                        <li>Гарантия качества</li>
+                        <li>Доступные цены</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-customGray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Контакты</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <p class="text-customGray-700 text-lg mb-6">Свяжитесь с нами прямо сейчас, чтобы обсудить детали вашего мероприятия и получить бесплатную консультацию.</p>
+                    <ul class="text-customGray-700 text-lg">
+                        <li class="mb-3"><span class="font-bold">Адрес:</span> ул. Центральная, 1</li>
+                        <li class="mb-3"><span class="font-bold">Телефон:</span> +7 (495) 123-45-67</li>
+                        <li class="mb-3"><span class="font-bold">Email:</span> info@svetlayapamyat.ru</li>
+                    </ul>
+                </div>
+                <div>
+                    <form class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-customGray-700 text-sm font-bold mb-2">Ваше имя</label>
+                            <input type="text" id="name" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Введите ваше имя">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-customGray-700 text-sm font-bold mb-2">Ваш email</label>
+                            <input type="email" id="email" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Введите ваш email">
+                        </div>
+                        <div>
+                            <label for="message" class="block text-customGray-700 text-sm font-bold mb-2">Сообщение</label>
+                            <textarea id="message" rows="4" class="shadow appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline" placeholder="Введите ваше сообщение"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full">Отправить</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-customGray-900 text-customGray-400 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Светлая Память. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+</html>
